@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.navBar {
+  position: relative;
+  height: 80px;
+  background: rgb(245, 245, 245);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 50px 0px 100px;
+}
+.menu-btn {
+  display: none;
+  font-size: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: black;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+.navBar ul {
+  display: flex;
+  list-style: none;
+}
+.navBar ul li a {
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding: 8px 10px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+.navBar ul li a:hover {
+  background-color: aquamarine;
+  transition: background-color 0.3s ease;
+  -webkit-transition: background-color 0.3s ease;
+  -moz-transition: background-color 0.3s ease;
+  -ms-transition: background-color 0.3s ease;
+  -o-transition: background-color 0.3s ease;
+}
+
+.navBar .Logo {
+  color: black;
+}
+
+@media (max-width: 940px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 80px;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    display: block;
+    text-align: center;
+    transition: left 0.3s ease-in-out;
+  }
+  .nav-links.active {
+    left: 0;
+  }
+
+  .nav-links li {
+    margin: 40px 0;
+  }
+  .navBar ul {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    background-color: white;
+    height: 100vh;
+    width: 100%;
+    display: block;
+    text-align: center;
+  }
+  .navBar ul li {
+    margin: 40px 0;
+  }
+  .navBar ul li a {
+    font-size: 20px;
+    display: block;
+    color: black;
+    padding: 10px;
+  }
+  .nav-links li a {
+    font-size: 20px;
+    display: block;
+    color: black;
+    padding: 10px;
+  }
+
+  .nav-links li a:hover {
+    background-color: aquamarine;
+  }
+}
